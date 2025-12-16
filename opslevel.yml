@@ -1,0 +1,107 @@
+# OpsLevel Service Catalog Descriptor
+# This file enables automatic service discovery and integration with OpsLevel's
+# service maturity and compliance tracking systems.
+
+version: 1
+
+service:
+  # Service identification and metadata
+  name: also-derk-test
+  description: A JavaScript-based service repository for the organization
+  
+  # Service tier/criticality level
+  # Options: tier_1 (critical), tier_2 (high), tier_3 (medium), tier_4 (low)
+  tier: tier_3
+  
+  # Service lifecycle stage
+  # Options: production, development, staging, deprecated, experimental
+  lifecycle: development
+  
+  # Primary programming language and framework
+  language: javascript
+  framework: nodejs
+  
+  # Owner information (team or individual responsible for the service)
+  owner: engineering-team
+  
+  # Repository and documentation links
+  repository: https://github.com/organization/also-derk-test
+  documentation: https://github.com/organization/also-derk-test/blob/main/README.md
+  
+  # Service tags for categorization and filtering
+  tags:
+    - javascript
+    - nodejs
+    - backend
+    - service
+    - development
+  
+  # Custom properties relevant to organizational standards
+  properties:
+    deployment_type: containerized
+    cloud_provider: aws
+    region: us-east-1
+    monitoring_enabled: true
+    logging_enabled: true
+    ci_cd_platform: github-actions
+
+# Contact methods and escalation channels for on-call support
+contacts:
+  - type: email
+    value: engineering-team@organization.com
+    display_name: Engineering Team
+  - type: slack
+    value: "#engineering-support"
+    display_name: Engineering Support Channel
+  - type: pagerduty
+    value: engineering-on-call
+    display_name: Engineering On-Call
+
+# Dependencies declarations
+dependencies:
+  # Upstream services this service depends on
+  upstream: []
+  
+  # Downstream services that depend on this service
+  downstream: []
+
+# Tools and integrations
+tools:
+  # Source control
+  repository:
+    name: GitHub
+    url: https://github.com/organization/also-derk-test
+  
+  # CI/CD pipelines
+  ci_cd:
+    name: GitHub Actions
+    url: https://github.com/organization/also-derk-test/actions
+  
+  # Monitoring and observability
+  monitoring: []
+  
+  # Documentation
+  documentation:
+    - name: README
+      url: https://github.com/organization/also-derk-test/blob/main/README.md
+
+# Compliance and security
+compliance:
+  # Security scanning enabled
+  security_scanning: true
+  
+  # Dependency scanning enabled
+  dependency_scanning: true
+  
+  # Code review required
+  code_review_required: true
+  
+  # Branch protection enabled
+  branch_protection: true
+
+# Additional metadata
+metadata:
+  created_at: 2024-01-01
+  last_updated: 2024-01-01
+  maintained: true
+  public: false
