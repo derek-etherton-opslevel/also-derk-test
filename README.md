@@ -1,1 +1,1 @@
-yahoo
+NOT RATE LIMITED
